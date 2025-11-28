@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function toliqIsm(ism, familiya) {
+            console.log(`To'liq ism: ${ism} ${familiya}`);
+        }
+        toliqIsm('Bonu', 'Bekpolatova')
+
+        function kvadratYigindi(a, b) {
+            return a*a + b*b
+        }
+        let natija = kvadratYigindi(2, 3);
+        console.log('Natija:', natija);
+        
+        function raqamlarniBirlashtirish(a, b) {
+            return a.toString() + b.toString();
+        }
+        console.log(raqamlarniBirlashtirish(5, 8));
+
+        function cToF(celsius) {
+            return (celsius * 9/5) + 32;
+        }
+        console.log("20°C =", cToF(20), "°F");
+        
+
+        function juftToq(son){
+            return (son % 2 === 0) ? "juft" : "toq";
+        }
+        console.log(juftToq(7));
+        console.log(juftToq(12));
+
+        function matnUzunligi(matn){
+            return matn.length;
+        }
+        console.log("uzunligi:", matnUzunligi("salom dunyo"));
+
+        function daraja(son, daraja) {
+            return Math.pow(son, daraja)
+        }
+        console.log("natija:", daraja(3, 4))
+        
+        function yoshKatergoriya(yosh) {
+            if(yosh < 13) return "Bola";
+            else if(yosh < 20) return "o'smir";
+            else if(yosh < 60) return "Kattalar";
+            else return "Keksalar"
+        }
+
+        console.log(yoshKatergoriya(8));
+        console.log(yoshKatergoriya(17));
+        console.log(yoshKatergoriya(35));
+        console.log(yoshKatergoriya(70));
+
+        function sozlarSoni(matn){
+            return matn.split(" ").length;
+        }
+        console.log(sozlarSoni("Men dasturlashni o'rganmaqdaman"));
+
+        function toqYigindi(n) {
+            let sum = 0;
+            for(let i = 1; i <= n; i+=2){
+                sum += i
+            }
+            return sum;
+        }
+        console.log("yig'indi:", toqYigindi(10));
+        
+        
+        
+    </script>
+</body>
+</html>
